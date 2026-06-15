@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+/* ReactFlow overrides */
+.react-flow__controls button {
+  background: #1e2535 !important;
+  border-color: #3b4a6b !important;
+  color: #c8d4f0 !important;
+  fill: #c8d4f0 !important;
+}
+
+.react-flow__controls button:hover {
+  background: #253047 !important;
+}
+
+.react-flow__edge-path {
+  stroke: #4f8ef7 !important;
+  stroke-width: 2;
+}
+
+.react-flow__connection-line {
+  stroke: #4f8ef7;
+  stroke-width: 2;
+}
